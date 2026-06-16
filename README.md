@@ -1,8 +1,8 @@
 # Taplid
 
-Audit and validate AI output and structured artifacts before you trust them.
+Audit AI outputs and validate structured artifacts before you trust them.
 
-Taplid helps teams run audits, retrieve saved audit results, and verify signed attestations across the web app, SDK, HTTP API, CLI, MCP, CI pipelines, and OpenAI-compatible integrations.
+Taplid checks LLM responses, AI code reviews, SQL, Docker, Kubernetes YAML, JSON Schema, API contracts, configs, security rules, and technical review claims against supplied context, schema, code, config, or policy.
 
 ## Start here
 
@@ -27,7 +27,16 @@ Taplid has three core operations:
 
 ## Artifact and schema validation
 
-Artifact mode checks structured outputs such as code, SQL, configs, schemas, API contracts, Docker, Kubernetes YAML, Terraform, security rules, JSON Schema, and technical review claims against the supplied spec or source context.
+Artifact mode works as a schema checker, config validator, SQL schema checker, Docker/Kubernetes checker, API contract validator, and AI code-review verifier.
+
+Use it for:
+
+- JSON Schema and structured output checks
+- SQL schema and DDL validation
+- Docker, Kubernetes YAML, and Terraform/IaC checks
+- API, HTTP, CORS, and policy contract checks
+- Security, secrets, credentials, and auth-header checks
+- AI code reviews, implementation plans, and agent workflows
 
 ## Packages
 
@@ -35,11 +44,11 @@ Artifact mode checks structured outputs such as code, SQL, configs, schemas, API
 | --- | --- |
 | [`@taplid/client`](https://www.npmjs.com/package/@taplid/client) | Server-side SDK |
 | [`@taplid/cli`](https://www.npmjs.com/package/@taplid/cli) | Local and CI audit checks |
-| [`@taplid/mcp`](https://www.npmjs.com/package/@taplid/mcp) | MCP server for Claude, Cursor, and other agents |
+| [`@taplid/mcp`](https://www.npmjs.com/package/@taplid/mcp) | MCP server for Claude, Cursor, OpenAI-compatible agents, and other MCP clients |
 
 ## Documentation
 
-The full integration guide, request examples, response format, CLI commands, MCP setup, OpenAI-compatible usage, retrieval, and verification examples are maintained here:
+The full integration guide, code examples, response format, CLI commands, MCP setup, OpenAI-compatible usage, retrieval, and verification examples are maintained here:
 
 https://taplid.com/docs
 
